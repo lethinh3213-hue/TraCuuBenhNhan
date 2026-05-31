@@ -137,16 +137,6 @@ namespace TraCuuBenhNhan.Repositories
                     sql.Append(" AND ct.SoLuong <= @SoLuongKeDen ");
                     cmd.Parameters.AddWithValue("@SoLuongKeDen", tc.SoLuongKeDen.Value);
                 }
-                if (tc.SoLuongTonTu.HasValue)
-                {
-                    sql.Append(" AND lt.SoLuongTon >= @SoLuongTonTu ");
-                    cmd.Parameters.AddWithValue("@SoLuongTonTu", tc.SoLuongTonTu.Value);
-                }
-                if (tc.SoLuongTonDen.HasValue)
-                {
-                    sql.Append(" AND lt.SoLuongTon <= @SoLuongTonDen ");
-                    cmd.Parameters.AddWithValue("@SoLuongTonDen", tc.SoLuongTonDen.Value);
-                }
 
                 sql.Append(" ORDER BY bn.MaBenhNhan ");
 

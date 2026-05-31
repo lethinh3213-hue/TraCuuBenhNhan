@@ -26,7 +26,5 @@
         public string MaCachDung { get; set; } = string.Empty;
         public int? SoLuongKeTu { get; set; } = null;
         public int? SoLuongKeDen { get; set; } = null;
-        public int? SoLuongTonTu { get; set; } = null;
-        public int? SoLuongTonDen { get; set; } = null;
     }
 }

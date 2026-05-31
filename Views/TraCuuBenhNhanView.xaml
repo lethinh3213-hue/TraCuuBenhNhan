@@ -224,7 +224,7 @@
                     </StackPanel>
                 </Grid>
 
-                <!-- =========== HÀNG 4: Số lượng thuốc kê || Số lượng thuốc tồn =========== -->
+                <!-- =========== HÀNG 4: Số lượng thuốc kê =========== -->
                 <Grid Grid.Row="3" Margin="0,0,0,15">
                     <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="*"/>
@@ -241,18 +241,6 @@
                         <TextBlock Text="Đến" Style="{StaticResource RangeLabel}"/>
                         <TextBox Width="100" Style="{StaticResource InputBox}"
                                  Text="{Binding SoLuongKeDenStr, UpdateSourceTrigger=PropertyChanged}"/>
-                    </StackPanel>
-
-                    <!-- Số lượng thuốc tồn -->
-                    <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="10,0,0,0">
-                        <TextBlock Text="Số lượng thuốc tồn" Foreground="#374151" FontSize="12"
-                                   VerticalAlignment="Center" Width="120"/>
-                        <TextBlock Text="Từ" Style="{StaticResource RangeLabel}" Margin="0,0,4,0"/>
-                        <TextBox Width="100" Style="{StaticResource InputBox}"
-                                 Text="{Binding SoLuongTonTuStr, UpdateSourceTrigger=PropertyChanged}"/>
-                        <TextBlock Text="Đến" Style="{StaticResource RangeLabel}"/>
-                        <TextBox Width="100" Style="{StaticResource InputBox}"
-                                 Text="{Binding SoLuongTonDenStr, UpdateSourceTrigger=PropertyChanged}"/>
                     </StackPanel>
                 </Grid>
 
@@ -272,12 +260,15 @@
                         <DataGridTextColumn Header="STT"
                                             Binding="{Binding STT}"
                                             Width="50"/>
-                        <DataGridTextColumn Header="Họ tên bệnh nhân"
+                        <DataGridTextColumn Header="Họ tên"
                                             Binding="{Binding HoTen}"
                                             Width="*"/>
                         <DataGridTextColumn Header="Ngày khám"
                                             Binding="{Binding NgayKham, StringFormat=dd/MM/yyyy}"
                                             Width="120"/>
+                        <DataGridTextColumn Header="Năm sinh"
+                                            Binding="{Binding NamSinh}"
+                                            Width="90"/>
                         <DataGridTextColumn Header="Loại phòng khám"
                                             Binding="{Binding TenLoaiPhongKham}"
                                             Width="*"/>

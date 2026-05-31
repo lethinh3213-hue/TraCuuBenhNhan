@@ -46,8 +46,6 @@ namespace TraCuuBenhNhan.ViewModels
         [ObservableProperty] private string namSinhDenStr = string.Empty;
         [ObservableProperty] private string soLuongKeTuStr = string.Empty;
         [ObservableProperty] private string soLuongKeDenStr = string.Empty;
-        [ObservableProperty] private string soLuongTonTuStr = string.Empty;
-        [ObservableProperty] private string soLuongTonDenStr = string.Empty;
 
         //  KẾT QUẢ 
         [ObservableProperty] private ObservableCollection<KetQuaTraCuuItem> danhSachKetQua = new();
@@ -97,6 +95,7 @@ namespace TraCuuBenhNhan.ViewModels
                     STT = stt++,
                     HoTen = kq.HoTen,
                     NgayKham = kq.NgayKham,
+                    NamSinh = kq.NamSinh,
                     TenLoaiPhongKham = kq.TenLoaiPhongKham,
                     TenLoaiBenh = kq.TenLoaiBenh,
                     TrieuChung = kq.TrieuChung,
@@ -136,9 +135,7 @@ namespace TraCuuBenhNhan.ViewModels
                 NamSinhTu = ParseNullableInt(NamSinhTuStr),
                 NamSinhDen = ParseNullableInt(NamSinhDenStr),
                 SoLuongKeTu = ParseNullableInt(SoLuongKeTuStr),
-                SoLuongKeDen = ParseNullableInt(SoLuongKeDenStr),
-                SoLuongTonTu = ParseNullableInt(SoLuongTonTuStr),
-                SoLuongTonDen = ParseNullableInt(SoLuongTonDenStr)
+                SoLuongKeDen = ParseNullableInt(SoLuongKeDenStr)
             };
 
             return tc;
@@ -168,6 +165,7 @@ namespace TraCuuBenhNhan.ViewModels
         [ObservableProperty] private int sTT;
         [ObservableProperty] private string hoTen = string.Empty;
         [ObservableProperty] private DateTime ngayKham;
+        [ObservableProperty] private int namSinh;
         [ObservableProperty] private string tenLoaiPhongKham = string.Empty;
         [ObservableProperty] private string tenLoaiBenh = string.Empty;
         [ObservableProperty] private string trieuChung = string.Empty;
